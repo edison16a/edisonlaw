@@ -30,8 +30,8 @@ import { encodeWebp } from './lib/encode.mjs';
 
 /** Same order as src/content/projects.ts. */
 const PROJECTS = [
-  'backbond',
   'coere',
+  'backbond',
   'bloom',
   'sandboxlab-ml',
   'standoff',

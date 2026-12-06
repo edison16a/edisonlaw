@@ -1,7 +1,7 @@
 import type { Project } from './types';
 
 /** The project the spiral opens on. Change it to lead with a different one. */
-export const featuredProjectId = 'backbond';
+export const featuredProjectId = 'coere';
 
 /**
  * Every project card in the spiral, in display order.
@@ -9,6 +9,16 @@ export const featuredProjectId = 'backbond';
  * List up to four more in `screenshots` to give a project a row of screenshots.
  */
 export const projects: Project[] = [
+  {
+    id: 'coere',
+    name: 'Coere',
+    badges: [],
+    stack: ['Next.js', 'TypeScript', 'Supabase', 'Extensions API', 'Preact', 'SQLite', 'ONNX Runtime Web', 'Model Context Protocol'],
+    description:
+      'My startup, backed by Not Yet Ventures at a $2 million valuation, building a universal memory layer for AI. A Chrome extension built with WXT and Preact saves chats from ChatGPT, Claude, Gemini and six more AIs through per platform DOM adapters, and indexes them in SQLite WebAssembly on OPFS with MiniLM vectors from ONNX Runtime Web, so search and context injection run on your own machine. One TypeScript monorepo shares the engine, memory model and open .coere format across the extension, a Hono server that exposes memory over Model Context Protocol, and the Next.js and Supabase site and accounts.',
+    links: [{ label: 'coere.ai', href: 'https://www.coere.ai' }],
+    image: '/projects/coere.webp',
+  },
   {
     id: 'backbond',
     name: 'Backbond',
@@ -18,16 +28,6 @@ export const projects: Project[] = [
       'Computational platform for drug engineering, developed at Optagon Labs. Built the core infrastructure, security and databases, plus billing, usage metering, organizations and project ingestion.',
     links: [{ label: 'optagonlabs.com', href: 'https://optagonlabs.com' }],
     image: '/projects/backbond.webp',
-  },
-  {
-    id: 'coere',
-    name: 'Coere',
-    badges: [],
-    stack: ['Next.js', 'TypeScript', 'Supabase', 'Extensions API', 'Preact', 'SQLite', 'ONNX Runtime Web', 'Model Context Protocol'],
-    description:
-      'My startup, VC backed at a $2 million valuation. Coere accelerates AI use with a universal memory layer across every AI, so what you told one AI the next one already knows. A Chrome extension saves your chats from ChatGPT, Claude, Gemini and six more AIs, finds the right one while you type, and moves any chat to another AI. Search and memory run on your own machine, and the site, dashboard and accounts run on Next.js and Supabase.',
-    links: [{ label: 'coere.ai', href: 'https://www.coere.ai' }],
-    image: '/projects/coere.webp',
   },
   {
     id: 'bloom',
