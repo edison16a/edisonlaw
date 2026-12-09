@@ -15,7 +15,7 @@ export const projects: Project[] = [
     badges: [],
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Extensions API', 'Preact', 'SQLite', 'ONNX Runtime Web', 'Model Context Protocol'],
     description:
-      'My startup, backed by Not Yet Ventures at a $2 million valuation, building a universal memory layer for AI. A Chrome extension built with WXT and Preact saves chats from ChatGPT, Claude, Gemini and six more AIs through per platform DOM adapters, and indexes them in SQLite WebAssembly on OPFS with MiniLM vectors from ONNX Runtime Web, so search and context injection run on your own machine. One TypeScript monorepo shares the engine, memory model and open .coere format across the extension, a Hono server that exposes memory over Model Context Protocol, and the Next.js and Supabase site and accounts.',
+      'My startup, backed by Not Yet Ventures at a $2 million valuation. Coere is advanced AI memory: a universal layer that follows you across the AI tools you already use, so what you told one AI the next one already knows.',
     links: [{ label: 'coere.ai', href: 'https://www.coere.ai' }],
     image: '/projects/coere.webp',
   },
