@@ -15,7 +15,7 @@ export const projects: Project[] = [
     badges: [],
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Extensions API', 'Preact', 'SQLite', 'ONNX Runtime Web', 'Model Context Protocol'],
     description:
-      'My startup, backed by Not Yet Ventures at a $2 million valuation, and it is built to change how people use AI. Coere is advanced AI memory that you own. It saves your chats from ChatGPT, Claude, Gemini and six more AIs, finds the right one while you type, and moves any chat to another AI, so you never start from zero again. Every AI you use already knows what you told the last one, and your memory stays yours.',
+      'My startup, backed by Not Yet Ventures at a $2 million valuation. Coere is advanced AI memory: a universal layer that follows you across every AI tool you use. Coere Forge allows developers to know their users better on day one.',
     links: [{ label: 'coere.ai', href: 'https://www.coere.ai' }],
     image: '/projects/coere.webp',
   },
