@@ -15,7 +15,7 @@ export const projects: Project[] = [
     badges: [],
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Extensions API', 'Preact', 'SQLite', 'ONNX Runtime Web', 'Model Context Protocol'],
     description:
-      'My startup, backed by Not Yet Ventures at a $2 million valuation. Coere is advanced AI memory: a universal layer that follows you across every AI tool you use. Coere Forge allows developers to know their users better on day one.',
+      'My startup, backed by Not Yet Ventures in a round at a $2 million valuation. Coere is advanced AI memory: a universal layer that follows you across every AI tool you use. Coere Forge, our memory layer for apps and agents, is engineered for production: in our benchmarks it is up to 30× cheaper to build memory and up to 17× faster than Mem0 open source.',
     links: [{ label: 'coere.ai', href: 'https://www.coere.ai' }],
     image: '/projects/coere.webp',
   },
